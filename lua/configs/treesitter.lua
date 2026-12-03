@@ -35,7 +35,7 @@ function M.opts()
 end
 
 function M.config(_, opts)
-  require("nvim-treesitter.install").compilers = { "zig" }
+  require("nvim-treesitter.install").compilers = { "zig", "clang", "gcc", "cc" }
 
   local parser_config = require("nvim-treesitter.parsers").get_parser_configs()
   parser_config.jai = {
