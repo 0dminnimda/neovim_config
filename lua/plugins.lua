@@ -58,6 +58,7 @@ return {
   -- highlighting
   {
         "nvim-treesitter/nvim-treesitter",
+        branch = "master", -- config uses legacy API (get_parser_configs, configs.setup); main removed it
         event = { "BufReadPost", "BufNewFile", "BufEnter" },
         cmd = { "TSInstall", "TSBufEnable", "TSBufDisable", "TSModuleInfo" },
         build = ":TSUpdate",
